@@ -1,0 +1,9 @@
+# Android build & signing artifacts
+*.apk
+*.aab
+*.apks
+*.idsig
+
+# OS metadata
+.DS_Store
+Thumbs.db

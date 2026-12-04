@@ -1,0 +1,50 @@
+name: Feature Request
+description: Suggest an improvement or idea for ZenRoutine
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea that would make ZenRoutine calmer or more helpful? Share it below.
+
+  - type: dropdown
+    id: feature_area
+    attributes:
+      label: Feature Area
+      description: Which part of ZenRoutine does this relate to?
+      options:
+        - Dashboard
+        - Routines
+        - Tasks & Reminders
+        - Money
+        - Notes
+        - Backups & Settings
+        - Updates / Installer
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem_need
+    attributes:
+      label: Problem / Need
+      description: What friction or workflow gap are you experiencing?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Solution
+      description: How would you like this to work?
+    validations:
+      required: true
+
+  - type: textarea
+    id: philosophy_fit
+    attributes:
+      label: How it fits ZenRoutine's calm, local-first philosophy
+      description: How does this keep ZenRoutine distraction-free, intentional, and private?
+    validations:
+      required: true
