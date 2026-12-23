@@ -4,7 +4,7 @@
 
 Inspired by James Clear's *Atomic Habits*, ZenRoutine brings together daily routines, actionable tasks, block notes, and mindful finances in one quiet, distraction-free space—designed around small, consistent habits rather than digital noise.
 
-- **Android 9+** (API 28+)
+- **Android 11+** (API 30+)
 - **Local-First** — your data lives on your device
 - **No Accounts** — start immediately with zero sign-up
 - **No Tracking** — zero analytics, ads, or telemetry
@@ -17,8 +17,8 @@ Inspired by James Clear's *Atomic Habits*, ZenRoutine brings together daily rout
 - [**All Releases**](https://github.com/royal-15/ZenRoutine-Releases/releases)
 
 Each GitHub Release includes:
-- `ZenRoutine-vX.Y.Z.apk` — the Android application package
-- `PATCH.md` — full release notes for that version
+- `ZenRoutine-vX.Y.Z.apk` — the Android application package (attached as the release asset)
+- Full release notes directly in the GitHub Release description
 
 ### Sideloading Steps
 1. Open the [**Latest Release**](https://github.com/royal-15/ZenRoutine-Releases/releases/latest) page and download `ZenRoutine-vX.Y.Z.apk`.
@@ -51,7 +51,7 @@ Network access is used solely when checking this public GitHub Releases reposito
 ## Feedback & Releases
 
 - **Bug Reports & Feature Requests**: Open an issue in the [**Issues tab**](https://github.com/royal-15/ZenRoutine-Releases/issues) using the provided templates.
-- **Release Notes**: Each release attaches `PATCH.md` with detailed notes, and the latest 3 versions are viewable directly inside the app.
+- **Release Notes**: Full release notes are published directly in each GitHub Release description, and the latest 3 versions are viewable inside the app.
 - **Developer**: [github.com/royal-15](https://github.com/royal-15)
 
 ---
